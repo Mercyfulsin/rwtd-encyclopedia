@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the Einherjar of Rogue with the Dead, their fixed abilities, recruitment pools, and Bond gifts.">
+  <meta name="theme-color" content="#14161b">
+  <title>Einherjar Codex · Rogue with the Dead</title>
+  <link rel="stylesheet" href="./styles.css?v=8">
+  <script src="./app.js?v=6" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Einherjar Codex home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span><strong>Einherjar Codex</strong><small>Rogue with the Dead</small></span>
+    </a>
+    <nav class="header-links" aria-label="Site sections">
+      <a class="method-link" href="./" aria-current="page">Einherjar</a>
+      <a class="method-link" href="./changelog.html">Changelog</a>
+      <a class="method-link" href="#sources">Data &amp; sources</a>
+    </nav>
+  </header>
+  <main class="workspace">
+    <aside class="browser" aria-label="Einherjar index">
+      <div class="browser-heading">
+        <h1>Einherjar</h1>
+        <output id="result-count" for="search rarity role" aria-live="polite"></output>
+      </div>
+      <div class="search-wrap">
+        <label class="sr-only" for="search">Search Einherjar</label>
+        <input id="search" type="search" placeholder="Search Einherjar" autocomplete="off">
+      </div>
+      <div class="filters">
+        <label for="rarity">Rarity<select id="rarity"><option value="">All rarities</option></select></label>
+        <label for="role">Class<select id="role"><option value="">All classes</option></select></label>
+      </div>
+      <div id="unit-list" class="unit-list"></div>
+    </aside>
+    <article id="detail" class="detail" aria-labelledby="unit-title">
+      <p class="loading" role="status">Loading the Einherjar catalog…</p>
+    </article>
+  </main>
+  <footer class="source-footer" id="sources">
+    <div>
+      <strong>Einherjar Codex</strong>
+      <p>Unofficial fan encyclopedia for Rogue with the Dead.</p>
+    </div>
+    <div>
+      <strong>Data sources</strong>
+      <p>Android build <span id="build">3.19.2</span>. Unit templates, banner tables, Bond rewards, and gift rules are based on the shipped game data.</p>
+      <p>Character art, icons, and game names belong to room6 and their respective rights holders.</p>
+    </div>
+  </footer>
+</body>
+</html>

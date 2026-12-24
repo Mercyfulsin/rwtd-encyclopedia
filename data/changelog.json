@@ -1,0 +1,259 @@
+{
+  "releases": [
+    {
+      "version": "3.20.0",
+      "versionCode": 2070,
+      "baseline": "3.19.2",
+      "summary": "Earn Idunn Coins during the year-end festival. The event brings a new Forbidden Guardian, the returning Demon Lords campaign, and the Fortune Wheel Roulette.",
+      "sections": [
+        {
+          "title": "Rogue Festival and Fortune Wheel",
+          "layout": "wide",
+          "items": [
+            {
+              "name": "Idunn Coins",
+              "description": "Earn these through festival activities and exchange them in the Festival tab of the seasonal shop.",
+              "image": "idunn-coins",
+              "effect": "Festival currency"
+            },
+            {
+              "name": "Fortune Ticket",
+              "description": "Spend a ticket to spin the year-end roulette. The item text says unused tickets convert at the end of the event. The event prize list and odds are set separately.",
+              "image": "fortune-ticket",
+              "effect": "100 rubies per unused ticket"
+            }
+          ]
+        },
+        {
+          "title": "A Million Demon Lords campaign",
+          "layout": "wide",
+          "items": [
+            {
+              "name": "Idunn Coins",
+              "description": "room6 lists the campaign as a way to earn Idunn Coins. The announcement gives no amounts or milestone requirements.",
+              "effect": "Festival currency"
+            },
+            {
+              "name": "Proof of Demon Lord conquering",
+              "description": "The in-game description awards this certificate for defeating the Demon Lord during the campaign. The certificate was also present in 3.19.2."
+            },
+            {
+              "name": "Personal and community milestones",
+              "description": "The campaign screen tracks your wins and the community total. Its text says campaign milestone rewards are distributed after the event ends. The APK includes titles such as Demon Lord Slaying Hero and Demon Lord Defeater, grades 1–5. The active thresholds and reward amounts for this festival remain unverified."
+            }
+          ]
+        },
+        {
+          "title": "How to earn Idunn Coins",
+          "layout": "wide",
+          "table": {
+            "columns": [
+              "Activity",
+              "Coins in the APK"
+            ],
+            "rows": [
+              [
+                "Defeat a regular boss",
+                "2"
+              ],
+              [
+                "Defeat a qualifying secret boss",
+                "3"
+              ],
+              [
+                "Give an Einherjar a gift",
+                "5"
+              ],
+              [
+                "Claim the daily bonus",
+                "50"
+              ],
+              [
+                "Return from Ginnungagap",
+                "40"
+              ],
+              [
+                "Return from Midgard of Yore",
+                "30"
+              ],
+              [
+                "Play Challenge of the Gods or Forest Defense",
+                "100"
+              ],
+              [
+                "Reach each 30-level or 30-wave milestone in those two modes",
+                "10"
+              ],
+              [
+                "Return from an EX dungeon on Normal / Hard / Hell / Infinite Hell",
+                "50 / 100 / 150 / 200"
+              ]
+            ]
+          },
+          "note": "Selected trigger values from the 3.20.0 tables. Event and eligibility settings apply.",
+          "items": []
+        },
+        {
+          "title": "Festival shop",
+          "layout": "wide",
+          "items": [
+            {
+              "name": "Where to spend coins",
+              "description": "The seasonal shop includes a Festival tab for exchanging Idunn Coins. Its listings, prices, and purchase limits are fetched from the live event configuration. The APK does not verify which of the artifacts below are listed or what they cost.",
+              "image": "idunn-coins"
+            }
+          ]
+        },
+        {
+          "title": "New artifacts",
+          "layout": "wide",
+          "note": "English descriptions for the four festival-themed items are based on their shipped Japanese names and effect records. Values are for the individual artifact.",
+          "items": [
+            {
+              "name": "Golden Fleece",
+              "description": "Increases gem earnings from expeditions. Starts at +1% and gains one percentage point per level through Lv. 20. The drop reference points to the Forbidden Sheep.",
+              "image": "sheep-af-common",
+              "effect": "+1% to +20% expedition gems"
+            },
+            {
+              "name": "Bell of Departures",
+              "description": "When claiming supplies, adds a chance to receive an extra Bond Gift Box. The drop reference points to the Forbidden Sheep.",
+              "image": "sheep-af-rare",
+              "effect": "5% / 10% / 15% at Lv. 1 / 2 / 3"
+            },
+            {
+              "name": "Fresh Apple",
+              "description": "When claiming supplies, adds a chance to receive a Soul Fruit.",
+              "image": "festival-fresh-apple",
+              "effect": "10% extra Soul Fruit chance",
+              "subtitle": "瑞々しい林檎"
+            },
+            {
+              "name": "Kagami Mochi",
+              "description": "Increases the weight of all soldier types.",
+              "image": "festival-kagami-mochi",
+              "effect": "+3% soldier weight",
+              "subtitle": "迎春の鏡餅"
+            },
+            {
+              "name": "Kadomatsu",
+              "description": "Extends Einherjar lifespan.",
+              "image": "festival-kadomatsu",
+              "effect": "+10 years of lifespan",
+              "subtitle": "福寿の門松"
+            },
+            {
+              "name": "Shimekazari",
+              "description": "Reduces damage taken by all soldier types.",
+              "image": "festival-shimekazari",
+              "effect": "2% less damage taken",
+              "subtitle": "厄除けのしめ飾り"
+            }
+          ]
+        },
+        {
+          "title": "New Forbidden Guardian",
+          "items": [
+            {
+              "name": "Forbidden Sheep",
+              "description": "The zodiac-inspired limited guardian. Its monster row is Physical, and two artifact fallback drop records point to it.",
+              "image": "forbidden-sheep"
+            },
+            {
+              "name": "Sheep companion",
+              "description": "A smaller Physical sheep ships with its own monster entry and movement artwork.",
+              "image": "sheep-companion"
+            }
+          ]
+        },
+        {
+          "title": "Bond and login rewards",
+          "items": [
+            {
+              "name": "Year-end sacred sake",
+              "description": "A Bond gift with a provisional Japanese name in the APK. The value shown is before gift preferences and event bonuses.",
+              "image": "sacred-sake",
+              "effect": "40 base Bond EXP"
+            },
+            {
+              "name": "Soul Fruit Box",
+              "description": "The Japanese description says it contains one Soul Fruit. Its distribution is not established by the item record."
+            },
+            {
+              "name": "Year-end dialogue",
+              "description": "The build ships gift conversations and a New Year login conversation. There are no new playable Einherjar or troop master rows in this release."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "FairPointTriggerTable and CurrencyTable for coin rules and ticket details",
+        "ArtifactTable, AbilityTypeMasterTable, MonsterParamTable, and in-game effect text",
+        "Demon Lord campaign screen and item text for progress tracking, certificates, and titles",
+        "UseCase_FairShop and OneServerSeasonalShopData for the source of shop inventory",
+        "Unity Addressables for the event banner and item icons"
+      ],
+      "headline": "Rogue Festival",
+      "hero": {
+        "image": "rogue-festival",
+        "alt": "Rogue Festival banner from the game"
+      },
+      "sources": [
+        {
+          "label": "room6’s Rogue Festival announcement",
+          "url": "https://play.google.com/store/apps/eventdetails/4831579484594547061"
+        },
+        {
+          "label": "Rogue Festival on the App Store",
+          "url": "https://apps.apple.com/pk/app/rogue-with-the-dead-idle-rpg/id1515542137?eventid=6847419393"
+        }
+      ]
+    },
+    {
+      "version": "3.19.2",
+      "versionCode": 2062,
+      "baseline": "3.19.1",
+      "summary": "The new player-facing text focuses on bulk Einherjar selection and portal feedback.",
+      "sections": [
+        {
+          "title": "Einherjar management",
+          "items": [
+            {
+              "name": "Select All when returning Einherjar",
+              "description": "The help text says Select All picks eligible entries in the current filtered list. New confirmation text covers large selections, dispatched Einherjar, guided souls, and immortals."
+            }
+          ]
+        },
+        {
+          "title": "Portal feedback",
+          "items": [
+            {
+              "name": "Portal power-up warning",
+              "description": "A new message tells players that they cannot power up the portal while monsters are present."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        "English strings for Select All, return confirmations, and the portal warning",
+        "Comparison of signed 3.19.1 and 3.19.2 master tables and Unity addressable paths"
+      ]
+    }
+  ],
+  "artwork": {
+    "3.20.0": {
+      "rogue-festival": "Assets/HorizonRes/Addressables/StartUp/fair/christmas/event_banner.png",
+      "idunn-coins": "Assets/HorizonRes/Addressables/StartUp/items/currencies/icon-fair_point_christmas.png",
+      "fortune-ticket": "Assets/HorizonRes/Addressables/StartUp/items/currencies/icon-special_roulette_ticket_2025.png",
+      "sacred-sake": "Assets/HorizonRes/Addressables/StartUp/items/inheritance/icon-i_affection_sacred_sake.png",
+      "forbidden-sheep": "Assets/HorizonRes/Addressables/Individual/3.20.0-limited-secret/monster/sheep_l/sheep_l-icon.png",
+      "sheep-companion": "Assets/HorizonRes/Addressables/Individual/3.20.0-limited-secret/monster/sheep_foal_l/sheep_foal_l-icon.png",
+      "sheep-af-common": "Assets/HorizonRes/Addressables/Individual/3.20.0-limited-secret/items/artifacts/icon-sheep_af_common.png",
+      "sheep-af-rare": "Assets/HorizonRes/Addressables/Individual/3.20.0-limited-secret/items/artifacts/icon-sheep_af_rare.png",
+      "festival-fresh-apple": "Assets/HorizonRes/Addressables/Individual/3.20.0-limited-secret/items/artifacts/icon-festival_fresh_apple.png",
+      "festival-kagami-mochi": "Assets/HorizonRes/Addressables/Individual/3.20.0-limited-secret/items/artifacts/icon-festival_kagami_mochi.png",
+      "festival-kadomatsu": "Assets/HorizonRes/Addressables/Individual/3.20.0-limited-secret/items/artifacts/icon-festival_kadomatsu.png",
+      "festival-shimekazari": "Assets/HorizonRes/Addressables/Individual/3.20.0-limited-secret/items/artifacts/icon-festival_shimekazari.png"
+    }
+  }
+}
