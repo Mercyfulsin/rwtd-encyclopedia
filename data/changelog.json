@@ -476,7 +476,7 @@
           "items": [
             {
               "name": "Forbidden Sheep",
-              "description": "The zodiac-inspired sheep appears in You, Elly, Atli and Heavenfall modes during the Festival. Its limited missions award items for kill milestones. Golden Fleece and Bell of Departures are tied to its treasure.",
+              "description": "The zodiac sheep appears during the Festival in You, Elly, Atli and Heavenfall. Each mode tracks its own kill milestones, with separate rewards from opening the Forbidden Treasure.",
               "image": "forbidden-sheep"
             },
             {
@@ -485,6 +485,210 @@
               "image": "sheep-companion"
             }
           ]
+        },
+        {
+          "title": "Forbidden Sheep mission rewards",
+          "layout": "wide",
+          "note": "Each of the four modes has its own 44 milestones. The last reward is at 200 Sheep kills in that mode. Completing one ladder gives 1,320 rubies, seven chests, one Tome of special abilities and one Forbidden Guardian summoning stone.",
+          "table": {
+            "columns": [
+              "Sheep kills in that mode",
+              "Reward"
+            ],
+            "rows": [
+              [
+                "1, 5, 7, 13, 16",
+                "30 rubies at each milestone"
+              ],
+              [
+                "3, 10, 20",
+                "One chest at each milestone. See the mode table below."
+              ],
+              [
+                "25–195, every 5 kills except 50, 75, 100, 125, 150 and 175",
+                "30 rubies at each milestone"
+              ],
+              [
+                "50",
+                "Tome of special abilities ×1"
+              ],
+              [
+                "75, 125, 150, 175",
+                "One chest at each milestone. See the mode table below."
+              ],
+              [
+                "100",
+                "Forbidden Guardian summoning stone ×1"
+              ],
+              [
+                "200",
+                "300 rubies · final reward"
+              ]
+            ]
+          },
+          "items": []
+        },
+        {
+          "title": "Forbidden Sheep milestone chests by mode",
+          "layout": "wide",
+          "note": "Each cell shows the chest awarded at each listed kill count.",
+          "table": {
+            "columns": [
+              "Mode",
+              "3 and 10 kills",
+              "20 kills",
+              "75, 125, 150 and 175 kills"
+            ],
+            "rows": [
+              [
+                "You",
+                "Red chest",
+                "Spiky chest",
+                "Gold chest"
+              ],
+              [
+                "Elly",
+                "Green chest",
+                "Jade chest",
+                "Hellflame chest"
+              ],
+              [
+                "Atli",
+                "Blue chest",
+                "Blue sky chest",
+                "Blue flame chest"
+              ],
+              [
+                "Heavenfall",
+                "Dawn chest",
+                "Halo chest",
+                "Heavenly chest"
+              ]
+            ]
+          },
+          "items": []
+        },
+        {
+          "title": "Vengeful Threadbound Bride mission rewards",
+          "layout": "wide",
+          "note": "You, Elly, Atli and Heavenfall each have their own copy of this 17-milestone ladder. One completed ladder gives 1,500 rubies, five Tomes of special abilities, 20 Bond Gift Boxes, 15 Sortie aids, four Forbidden eternal gems, three Forbidden Guardian summoning stones and one Abyss Watcher summoning stone.",
+          "table": {
+            "columns": [
+              "Bride kills in that mode",
+              "Reward"
+            ],
+            "rows": [
+              [
+                "1",
+                "300 rubies"
+              ],
+              [
+                "3",
+                "Tome of special abilities ×2"
+              ],
+              [
+                "5",
+                "Bond Gift Box ×5"
+              ],
+              [
+                "7",
+                "Sortie aid ×5"
+              ],
+              [
+                "10",
+                "Bond Gift Box ×5"
+              ],
+              [
+                "13",
+                "300 rubies"
+              ],
+              [
+                "15",
+                "Forbidden eternal gem ×2"
+              ],
+              [
+                "17",
+                "Tome of special abilities ×3"
+              ],
+              [
+                "20",
+                "Forbidden Guardian summoning stone ×1"
+              ],
+              [
+                "23",
+                "Sortie aid ×5"
+              ],
+              [
+                "25",
+                "Bond Gift Box ×10"
+              ],
+              [
+                "27",
+                "400 rubies"
+              ],
+              [
+                "30",
+                "Forbidden eternal gem ×2"
+              ],
+              [
+                "35",
+                "Sortie aid ×5"
+              ],
+              [
+                "40",
+                "Forbidden Guardian summoning stone ×2"
+              ],
+              [
+                "45",
+                "500 rubies"
+              ],
+              [
+                "50",
+                "Abyss Watcher summoning stone ×1 · final reward"
+              ]
+            ]
+          },
+          "items": []
+        },
+        {
+          "title": "Guardian treasure drops and artifact caps",
+          "layout": "wide",
+          "note": "These four artifacts come from the Guardians’ Forbidden Treasures in any of the four modes. The 90:10 split is within each Guardian’s special-artifact pool. The treasure can also contain regular artifacts.",
+          "table": {
+            "columns": [
+              "Guardian",
+              "Artifact",
+              "Max level",
+              "Effect at the cap"
+            ],
+            "rows": [
+              [
+                "Sheep",
+                "Golden Fleece",
+                "20",
+                "+20% expedition gems"
+              ],
+              [
+                "Sheep",
+                "Bell of Departures",
+                "3",
+                "15% chance to get an extra Bond Gift Box when claiming supplies"
+              ],
+              [
+                "Bride",
+                "Thread of Vengeful Bond",
+                "20",
+                "+20% attack for Human soldiers"
+              ],
+              [
+                "Bride",
+                "Pledge Spider’s Evil Eye",
+                "1",
+                "All soldiers gain a multiplicative 30% bonus to attack and max HP, plus 1 percentage point per 5 combined Bond levels among deployed Einherjar."
+              ]
+            ]
+          },
+          "items": []
         },
         {
           "title": "Bond and login rewards",
@@ -524,7 +728,8 @@
         "Unity Addressables for the event banner and item icons",
         "Public title data checked December 25, 2026. limitedGacha: 2026/12/23 13:09:57, limitedSecretBoss: 2026/12/24 17:33:46, shop: 2026/12/23 20:05:48, specialLoginBonus: 2026/12/25 16:53:04, seasonalShop: 2026/12/25 14:26:20, campaign: 2026/12/25 12:57:37, bossChallenge: 2026/12/22 11:08:37, seasonalMission: 2026/12/23 13:09:00, specialRoulette: 2026/12/23 13:05:15.",
         "UniqueSoldierGachaTable, ShopTable and localized name records resolve the rerun schedules to Heroes at Sea, Beyla and the Vengeful Threadbound Bride.",
-        "Festival totals use the 3.20.0 seasonal shop cost calculation. The client truncates the configured coefficient to a whole percentage and rounds down each purchase price. Cross-checked against live shop prices at known purchase counts."
+        "Festival totals use the 3.20.0 seasonal shop cost calculation. The client truncates the configured coefficient to a whole percentage and rounds down each purchase price. Cross-checked against live shop prices at known purchase counts.",
+        "The December 25 limited Guardian schedule supplies 44 Sheep and 17 Bride mission tiers for each of four modes. The client uses boss-event and mode-specific mission keys. ChestSampleTable, ChestSampleVariantTable, ChestSampleTemplateTable and ArtifactTable supply chest names, drop pools and level caps."
       ],
       "headline": "Rogue Festival",
       "hero": {
@@ -543,6 +748,10 @@
         {
           "label": "GameWith’s live Festival guide and in-game help screenshots",
           "url": "https://gamewith.jp/roguewithdead/597031"
+        },
+        {
+          "label": "Limited Guardian artifact guide",
+          "url": "https://gamewith.jp/roguewithdead/513428"
         }
       ]
     },

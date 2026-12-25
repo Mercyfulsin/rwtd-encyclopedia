@@ -297,7 +297,8 @@ details > .card-grid, details > .note { margin: 0 0 10px; }
 .release-table th, .release-table td { border-bottom: 1px solid var(--border); padding: 5px 5px; }
 .release-table thead th { color: var(--accent-strong); }
 .release-table tbody th { font-weight: 450; }
-.release-table tbody td { color: var(--teal); white-space: nowrap; width: 8.5rem; }
+.release-table tbody td { color: var(--teal); width: 8.5rem; }
+.release-table tbody td:last-child { width: auto; }
 .release-sources { margin-top: 13px; }
 .release-sources ul { overflow-wrap: anywhere; }
 @media (max-width: 680px) {
