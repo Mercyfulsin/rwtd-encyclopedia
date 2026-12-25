@@ -46,10 +46,11 @@
         {
           "title": "How to earn Idunn Coins",
           "layout": "wide",
+          "note": "Payouts from the live Rogue Festival help, cross-checked against the Android 3.20.0 tables. See the return payouts by mode and expedition below.",
           "table": {
             "columns": [
               "Activity",
-              "Coins in the APK"
+              "Coins"
             ],
             "rows": [
               [
@@ -57,40 +58,155 @@
                 "2"
               ],
               [
-                "Defeat a qualifying secret boss",
+                "Defeat a Forbidden Guardian or Abyss Watcher",
                 "3"
               ],
               [
-                "Give an Einherjar a gift",
+                "Give an Einherjar one gift",
                 "5"
               ],
               [
-                "Claim the daily bonus",
+                "Claim supplies",
                 "50"
               ],
               [
-                "Return from Ginnungagap",
-                "40"
-              ],
-              [
-                "Return from Midgard of Yore",
-                "30"
-              ],
-              [
-                "Play Challenge of the Gods or Forest Defense",
+                "Play Forest Defense",
                 "100"
               ],
               [
-                "Reach each 30-level or 30-wave milestone in those two modes",
+                "Reach each 30-wave milestone in Forest Defense",
                 "10"
               ],
               [
-                "Return from an EX dungeon on Normal / Hard / Hell / Infinite Hell",
-                "50 / 100 / 150 / 200"
+                "Play Challenge of the Gods",
+                "100"
+              ],
+              [
+                "Reach each 30-level milestone in Challenge of the Gods",
+                "10"
               ]
             ]
           },
-          "note": "Selected trigger values from the 3.20.0 tables. Event and eligibility settings apply.",
+          "items": []
+        },
+        {
+          "title": "Main mode and dungeon returns",
+          "table": {
+            "columns": [
+              "Mode or difficulty",
+              "Coins"
+            ],
+            "rows": [
+              [
+                "You Mode",
+                "10"
+              ],
+              [
+                "Elly Mode",
+                "20"
+              ],
+              [
+                "Atli Mode",
+                "40"
+              ],
+              [
+                "Mirror Mode",
+                "80"
+              ],
+              [
+                "Heavenfall Mode",
+                "80"
+              ],
+              [
+                "Giant Maze",
+                "50"
+              ],
+              [
+                "Underworld Prison or White Peak Castle",
+                "80"
+              ],
+              [
+                "EX dungeon · Normal",
+                "50"
+              ],
+              [
+                "EX dungeon · Hard",
+                "100"
+              ],
+              [
+                "EX dungeon · Hell",
+                "150"
+              ],
+              [
+                "EX dungeon · Infinite Hell",
+                "200"
+              ]
+            ]
+          },
+          "items": []
+        },
+        {
+          "title": "Expedition returns",
+          "table": {
+            "columns": [
+              "Destination",
+              "Coins"
+            ],
+            "rows": [
+              [
+                "Mirkwood Periphery",
+                "10"
+              ],
+              [
+                "Himinbjorg Lake",
+                "12"
+              ],
+              [
+                "Yggdrasil woods",
+                "15"
+              ],
+              [
+                "Asgard Periphery",
+                "18"
+              ],
+              [
+                "Helheim Tributary",
+                "20"
+              ],
+              [
+                "Lux Aeterna, City of Scholars",
+                "25"
+              ],
+              [
+                "Ginnungagap",
+                "40"
+              ],
+              [
+                "Midgard of Yore",
+                "30"
+              ],
+              [
+                "Kigal of the Forever Damned",
+                "40"
+              ],
+              [
+                "Snow Peak Castle Wahlburg",
+                "45"
+              ],
+              [
+                "Giant Maze Search, Upper Floors",
+                "40"
+              ],
+              [
+                "Giant Maze Search, Lower Floors",
+                "50"
+              ],
+              [
+                "Demon Lord Fight",
+                "30"
+              ]
+            ]
+          },
           "items": []
         },
         {
@@ -187,7 +303,7 @@
         }
       ],
       "evidence": [
-        "FairPointTriggerTable and CurrencyTable for coin rules and ticket details",
+        "Live Festival help cross-checked with FairPointTriggerTable, ExpeditionDungeonTable, and localized names. CurrencyTable for ticket details.",
         "ArtifactTable, AbilityTypeMasterTable, MonsterParamTable, and in-game effect text",
         "Demon Lord campaign screen and item text for progress tracking, certificates, and titles",
         "UseCase_FairShop and OneServerSeasonalShopData for the source of shop inventory",
@@ -206,6 +322,10 @@
         {
           "label": "Rogue Festival on the App Store",
           "url": "https://apps.apple.com/pk/app/rogue-with-the-dead-idle-rpg/id1515542137?eventid=6847419393"
+        },
+        {
+          "label": "GameWith’s live Festival guide and in-game help screenshots",
+          "url": "https://gamewith.jp/roguewithdead/597031"
         }
       ]
     },
