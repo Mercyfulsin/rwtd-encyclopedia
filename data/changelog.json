@@ -522,42 +522,6 @@
         {
           "label": "GameWith’s live Festival guide and in-game help screenshots",
           "url": "https://gamewith.jp/roguewithdead/597031"
-        },
-        {
-          "label": "Soul Summoning schedule",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/limitedGacha.json"
-        },
-        {
-          "label": "Guardian schedule",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/limitedSecretBoss.json"
-        },
-        {
-          "label": "Limited shop offers",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/shop.json"
-        },
-        {
-          "label": "Login bonuses",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/specialLoginBonus.json"
-        },
-        {
-          "label": "Festival exchange",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/seasonalShop.json"
-        },
-        {
-          "label": "Campaign multipliers",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/campaign.json"
-        },
-        {
-          "label": "Divine Trials schedule",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/bossChallenge.json"
-        },
-        {
-          "label": "Demon Lord seasonal missions",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/seasonalMission.json"
-        },
-        {
-          "label": "Fortune Wheel configuration",
-          "url": "https://storage.roguewiththedead.com/A281C/TitleData/specialRoulette.json"
         }
       ]
     },
