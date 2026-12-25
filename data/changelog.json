@@ -278,128 +278,148 @@
           "title": "Festival shop",
           "layout": "wide",
           "items": [],
-          "note": "Open Events → Limited-Time Events → Rogue Festival → Shop. These are the published starting prices in Idunn Coins. Where shown, the multiplier applies on each purchase of that offer. Higher ruby tiers unlock after the listed purchases.",
+          "note": "Buying every offer to its limit from zero purchases costs 105,719 Idunn Coins. The four ruby tiers cost 22,019 of that total, and the four Festival artifacts cost 3,500. The table shows the actual in-game multipliers. Each purchase price rounds down before it is added to the total.",
           "table": {
             "columns": [
               "Offer",
               "Base coins · multiplier",
               "Limit",
-              "Unlock requirement"
+              "Unlock requirement",
+              "Coins to max"
             ],
             "rows": [
               [
                 "Beginner rubies exchange ×50",
                 "50 · ×1.1",
                 "20",
-                "—"
+                "—",
+                "2,852"
               ],
               [
                 "Intermediate rubies exchange ×100",
                 "100 · ×1.3",
                 "10",
-                "15 beginner purchases"
+                "15 beginner purchases",
+                "4,258"
               ],
               [
                 "Advanced rubies exchange ×200",
                 "150 · ×1.3",
                 "10",
-                "7 intermediate purchases"
+                "7 intermediate purchases",
+                "6,389"
               ],
               [
                 "Legendary ruby exchange ×300",
                 "200 · ×1.3",
                 "10",
-                "7 advanced purchases"
+                "7 advanced purchases",
+                "8,520"
               ],
               [
                 "Tome of quintuple growth",
-                "100 · ×1.051",
+                "100 · ×1.05",
                 "20",
-                "—"
+                "—",
+                "3,297"
               ],
               [
                 "Tome of skill amnesia",
                 "200 · ×1.1",
                 "10",
-                "—"
+                "—",
+                "3,184"
               ],
               [
                 "Tome of stat amnesia",
                 "200 · ×1.1",
                 "10",
-                "—"
+                "—",
+                "3,184"
               ],
               [
                 "Tome of special abilities",
-                "150 · ×1.051",
+                "150 · ×1.05",
                 "30",
-                "—"
+                "—",
+                "9,950"
               ],
               [
                 "Sortie aid",
                 "150 · ×1.02",
                 "50",
-                "—"
+                "—",
+                "12,664"
               ],
               [
                 "Forbidden Guardian summoning stone",
                 "300 · ×1.2",
                 "10",
-                "—"
+                "—",
+                "7,783"
               ],
               [
                 "Forbidden eternal gem",
-                "200 · ×1.051",
+                "200 · ×1.05",
                 "30",
-                "—"
+                "—",
+                "13,278"
               ],
               [
                 "Bond Gift Box",
-                "150 · ×1.051",
+                "150 · ×1.05",
                 "30",
-                "—"
+                "—",
+                "9,950"
               ],
               [
                 "Ambrosia of the Time Goddess",
-                "300 · ×1.051",
+                "300 · ×1.05",
                 "20",
-                "—"
+                "—",
+                "9,910"
               ],
               [
                 "Elixir of immortality",
                 "1,000 · ×5",
                 "2",
-                "—"
+                "—",
+                "6,000"
               ],
               [
                 "Fresh apple",
                 "2,000",
                 "1",
-                "—"
+                "—",
+                "2,000"
               ],
               [
                 "New Year’s kagami mochi",
                 "500",
                 "1",
-                "—"
+                "—",
+                "500"
               ],
               [
                 "Kadomatsu of good fortune",
                 "500",
                 "1",
-                "—"
+                "—",
+                "500"
               ],
               [
                 "Evil-warding shimekazari",
                 "500",
                 "1",
-                "—"
+                "—",
+                "500"
               ],
               [
                 "Demon Lord profile icon",
                 "1,000",
                 "1",
-                "—"
+                "—",
+                "1,000"
               ]
             ]
           }
@@ -503,7 +523,8 @@
         "seasonalShop shop 50 for the Festival exchange, joined to APK and in-game item labels",
         "Unity Addressables for the event banner and item icons",
         "Public title data checked December 25, 2026. limitedGacha: 2026/12/23 13:09:57, limitedSecretBoss: 2026/12/24 17:33:46, shop: 2026/12/23 20:05:48, specialLoginBonus: 2026/12/25 16:53:04, seasonalShop: 2026/12/25 14:26:20, campaign: 2026/12/25 12:57:37, bossChallenge: 2026/12/22 11:08:37, seasonalMission: 2026/12/23 13:09:00, specialRoulette: 2026/12/23 13:05:15.",
-        "UniqueSoldierGachaTable, ShopTable and localized name records resolve the rerun schedules to Heroes at Sea, Beyla and the Vengeful Threadbound Bride."
+        "UniqueSoldierGachaTable, ShopTable and localized name records resolve the rerun schedules to Heroes at Sea, Beyla and the Vengeful Threadbound Bride.",
+        "Festival totals use the 3.20.0 seasonal shop cost calculation. The client truncates the configured coefficient to a whole percentage and rounds down each purchase price. Cross-checked against live shop prices at known purchase counts."
       ],
       "headline": "Rogue Festival",
       "hero": {
